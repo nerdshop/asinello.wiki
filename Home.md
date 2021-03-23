@@ -18,3 +18,7 @@ Optionale Anforderungen:
 Anzeige der Dauer des eigenen Ballbesitzes (7-Segment-Anzeigen, farbliche Codierung der Besitz-LED, Uhrzeiger, abgefahrenes Anzeigemedium)
 Akustische Rückmeldung für Eingaben (Bestätigung bei erfolgreicher Ballübergabe, Fehlersignal bei Übergabeproblem)
 Akustischer Hinweis auf Ballempfang / fortwährenden Ballbesitz
+
+## Rollen
+
+Zur [[Rollenmatrix|Rollen]]
