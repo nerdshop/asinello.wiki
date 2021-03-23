@@ -22,3 +22,35 @@ Akustischer Hinweis auf Ballempfang / fortwährenden Ballbesitz
 ## Rollen
 
 Zur [[Rollenmatrix|Rollen]]
+
+## Vorschläge für Regeldetails
+
+Der Ball ist immer bei genau einem Spieler. Dieser Spieler kann den Ball an einen anderen Spieler abspielen.
+
+Für die Dauer des Ballbesitzes erhält ein Spieler Minuspunkte, z.B.
+
+kontinuierlich als Gesamtzeit des Ballbesitzes
+als Anzahl angebrochener n Minuten
+als Anzahl vollständiger n Minuten
+eine der oben genannten Varianten aber erst nach einer initialen Karenzzeit (also keine Minuspunkte bei schneller Reaktion)
+über die Dauer anschwellend oder abklingend
+Alternative / Variante: Der Ball ist eine Bombe und explodiert "sporadisch". Ein Spieler ehält Minuspunkte, wenn der Ball bei ihm explodiert. Das kann ggf. optisch angekündigt werden.
+
+
+Alternativ oder zusätzlich könnte der abspielende Spieler die Minuspunkte des angespielten Spielers als Pluspunkte gutgeschrieben bekommen.
+
+
+
+Variante Minispiel Ballabgabe: Um den Ball abgeben zu können, muss eine kleine Aufgabe (z.B. angelehnt an Senso) gelöst werden.
+
+
+
+Um die in der Grundidee angedeutete Hektik zu entschärfen, könnte der Ballbesitz in einem Zeitraster stattfinden, z.B. minütlich. Würde bedeuten: Ich bekomme den Ball. Nach 10 Sekunden wähle ich Mario als nächsten Ballbesitzer. Weitere 50 Sekunden später wechselt der Ball zu Mario.
+
+
+
+Spielzeiträume: Zeiten / Punkte immer aufzeichnen - All Time Score. Alternativ oder zusätzlich: wöchentliche Gewinner / Verlierer oder anderweitig definierbare Zeiträume.
+
+
+
+Klipp: jeder Spieler darf begrenzt Zeiträume definieren, in denen er keine Strafpunkte erhält (weil er arbeitet, schläft, ...) [nur als Gedanke - finde ich eigentlich doof. ;) ]
