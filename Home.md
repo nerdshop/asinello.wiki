@@ -6,6 +6,8 @@ Jeder Spieler versucht Ballbesitz zu vermeiden, indem er den Ball möglichst sch
 
 Anfangs ergibt sich möglicherweise ein hektisches hin und her des Balls. Später liegt der Ball eventuell eine Weile in der Wohnung eines Spielers herum, bis er dort bemerkt und an einen anderen Spieler abgespielt wird.
 
+[[images/IMG_20210315_101221988.jpg]]
+
 ## Projektziel
 
 Jeder Spieler hat ein Spielgerät zu Hause, das mit allen anderen Spielgeräten vernetzt ist (z.B. über einen zentralen Spielserver). Das Gerät muss zwei Funktionen bieten:
