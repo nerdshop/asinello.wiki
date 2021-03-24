@@ -42,7 +42,7 @@ Ein Batteriebetrieb ist für nachfolgende Projektiterationen vorgesehen.
 
 * Für spielrelevante Ausgaben besitzt das Gerät LEDs mit folgenden Anforderungen:
   * RGB LEDs
-  * 8 Stück oder mehr (nicht mehr als 32)
+  * 8 Stück oder mehr (nicht mehr als 32) (12 oder 24 währen nett für eine Uhr-Funktion)
   * einzeln steuerbar
   * kreisförmig angeordnet
 * Für Spieleingaben besitzt das Gerät einen Drehgeber mit Tastfunktion
@@ -98,7 +98,26 @@ Ein virtueller Ball wird von Spieler zu Spieler geworfen. Ziel jedes Spielers is
   * Durch Drücken der Taste wird der Ball an den ausgewählten Spieler abgespielt. Die Anzeige wechselt erst dann wieder in den Normalzustand, wenn die Transition bestätigt oder abgelehnt wurde.
   * Ist die Abwesenheit eines Spielgeräts bekannt, blinkt dessen Abschnitt rot und die Abgabe an ihn wird nicht versucht.
   * Ist kein anderer Spieler verfügbar, kann der Ball durch Tastendruck in die Luft geworfen werden. Er landet dann beim nächsten Spieler, dessen Verbindung wieder hergestellt wird.
+* Besondere Zustände wie Verbindungsverlust oder Nicht-Teilnahme an einem Spiel müssen über vom regulären Spielbetrieb unterscheidbare Muster oder Animationen visualisiert werden.
 
+#### Serveranforderungen
+
+* Spieleranmeldung
+  * Zu klären: per Spieler-Account oder Geräte-Id? Spierprofil (Name, LED-Farbe) Client- oder Serverseitig verwaltbar? Hängt an Account oder Geräte-Id?
+* Verwaltung einer oder mehrerer Spielsessions
+* Durchführung zuverlässiger Balltransitionen
+* Verbindungsprüfung der Clients
+  * Periodisch (keep alive)
+  * bei fehlschlagender Transition
+  * Tombstone-Meldung
+* Aufzeichnung von Ereigniszeitpunkten zur Aktualisierung der Zeitkonten
+  * Balltransaktionen
+  * Verbindungsprobleme
+* Webserver
+  * Scoreboard
+  * Anmeldung (? oder clientseitig?)
+  * Spielsteuerung (Runde beenden)
+  * Konfiguration
 
 # Alte Projektzielbeschreibung
 
