@@ -61,6 +61,22 @@ Ein Batteriebetrieb ist für nachfolgende Projektiterationen vorgesehen.
 * Optional: Buzzer für (seltene) Spielrelevante Ausgaben und Hinweis auf technische Ereignisse
 * Anforderungen an die Kommunikation mit dem Server werden vorrangig im Rahmen der Serverentwicklung und zur Realisierung des ersten Spiels erarbeitet. Sie werden nur durch technische Einschränkungen des Clients durch diesen beeinflusst.
 
+### Server
+
+Der Server dient als Kommunikationszentrale und als Single Point of Truth für ein laufendes Spiel.
+
+* Im Internet erreichbar für alle (mitspielenden) Spielgeräte
+* Auhentifizierung / Spieleranmeldung
+  * Zu klären: per Spieler-Account oder Geräte-Id? Spierprofil (Name, LED-Farbe) Client- oder Serverseitig verwaltbar? Hängt an Account oder Geräte-Id?
+* Transportverschlüsselung?
+* Webserver
+  * Übersicht laufenden Spiele
+  * Details für einzelne Spiele (Scoreboard, Steuerung)
+  * Anmeldung (? oder clientseitig?)
+  * Matchmaking?
+  * Konfiguration
+
+
 ### 1. Spiel
 
 Das erste Spiel soll leicht umsetzbar und leicht spielbar sein. Der Spielspaß ist diesen Vorgaben für den ersten Wurf untergeordnet.
@@ -102,8 +118,6 @@ Ein virtueller Ball wird von Spieler zu Spieler geworfen. Ziel jedes Spielers is
 
 #### Serveranforderungen
 
-* Spieleranmeldung
-  * Zu klären: per Spieler-Account oder Geräte-Id? Spierprofil (Name, LED-Farbe) Client- oder Serverseitig verwaltbar? Hängt an Account oder Geräte-Id?
 * Verwaltung einer oder mehrerer Spielsessions
 * Durchführung zuverlässiger Balltransitionen
 * Verbindungsprüfung der Clients
@@ -115,19 +129,5 @@ Ein virtueller Ball wird von Spieler zu Spieler geworfen. Ziel jedes Spielers is
   * Verbindungsprobleme
 * Webserver
   * Scoreboard
-  * Anmeldung (? oder clientseitig?)
+  * Matchmaking
   * Spielsteuerung (Runde beenden)
-  * Konfiguration
-
-# Alte Projektzielbeschreibung
-
-Jeder Spieler hat ein Spielgerät zu Hause, das mit allen anderen Spielgeräten vernetzt ist (z.B. über einen zentralen Spielserver). Das Gerät muss zwei Funktionen bieten:
-
-1. Eine Eingabemöglichkeit, um den Ball an einen anderen Spieler zu "werfen", sofern man den Ball selbst gerade inne hat. Dies kann etwa über dedizierte Taster für jeden anderen Spieler realisiert sein
-Eine Anzeige, ob man den Ball gerade inne hat. Dies kann z.B. über eine (blinkende) LED realisiert sein.
-Optionale Anforderungen:
-
-2. Eine Anzeige, bei welchem Spieler sich der Ball gerade befindet, z.B. über LEDs für jeden teilnehmenden Spieler.
-Anzeige der Dauer des eigenen Ballbesitzes (7-Segment-Anzeigen, farbliche Codierung der Besitz-LED, Uhrzeiger, abgefahrenes Anzeigemedium)
-Akustische Rückmeldung für Eingaben (Bestätigung bei erfolgreicher Ballübergabe, Fehlersignal bei Übergabeproblem)
-Akustischer Hinweis auf Ballempfang / fortwährenden Ballbesitz
