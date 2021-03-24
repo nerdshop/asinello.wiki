@@ -21,6 +21,8 @@ Anzeige der Dauer des eigenen Ballbesitzes (7-Segment-Anzeigen, farbliche Codier
 Akustische Rückmeldung für Eingaben (Bestätigung bei erfolgreicher Ballübergabe, Fehlersignal bei Übergabeproblem)
 Akustischer Hinweis auf Ballempfang / fortwährenden Ballbesitz
 
+Eine aktuelle und detailliertere [[Definition der Projektziele ist auf einer separaten Seite.|Projektziel]]
+
 ## Rollen
 
 Zur [[Rollenmatrix|Rollen]]
