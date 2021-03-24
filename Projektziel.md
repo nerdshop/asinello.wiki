@@ -59,6 +59,46 @@ Ein Batteriebetrieb ist für nachfolgende Projektiterationen vorgesehen.
 * Ggf. Reset- oder Sonderfunktionen nach Neustart des Geräts in Kombination mit Gedrückthalten des Tasters. Mal schauen. ;)
 * Technische Sonderzustände (unvollständige Konfiguration, Probleme bei Serververbindung) über spezielle Anzeigemuster des LED-Rings.
 * Optional: Buzzer für (seltene) Spielrelevante Ausgaben und Hinweis auf technische Ereignisse
+* Anforderungen an die Kommunikation mit dem Server werden vorrangig im Rahmen der Serverentwicklung und zur Realisierung des ersten Spiels erarbeitet. Sie werden nur durch technische Einschränkungen des Clients durch diesen beeinflusst.
+
+### 1. Spiel
+
+Das erste Spiel soll leicht umsetzbar und leicht spielbar sein. Der Spielspaß ist diesen Vorgaben für den ersten Wurf untergeordnet.
+
+Ein virtueller Ball wird von Spieler zu Spieler geworfen. Ziel jedes Spielers ist es, den Ball so selten wie möglich inne zu haben, d.h. die Gesamtzeit des Ballbesitzes zu minimieren.
+
+#### Regeln
+
+* Es gibt genau einen Ball, der sich stets bei genau einem Spieler befindet. Dieser Spieler hat den Ballbesitz.
+* Jeder Spieler hat ein Zeitkonto, von dem sein Ranglistenplatz abgeleitet wird (mehr Zeit ist besser)
+  * Zeiträume mit Ballbesitz werden vom Zeitkonto des Spielers abgezogen (Malus)
+  * Zeiträume ohne Ballbesitz werden dem Zeitkonto des Spielers gutgeschrieben (Bonus)
+  * Zeiträume ohne Verbindung des Spielgeräts zum Spielserver frieren das Zeitkonto des Spielers ein (um zu vermeiden, dass Ballbesitz durch Abschalten des Clients vermieden wird).
+* Der Spieler mit Ballbesitz kann den Ball jederzeit an einen anderen Spieler abspielen. Dadurch ist der angespielte Spieler im Ballbesitz.
+  * Das Abspielen des Balls schlägt fehl, wenn der Ball aufgrund technischer Probleme nicht vom angespielten Spielgerät angenommen wird.
+* Wird ein Verbindungsverlust beim Spieler mit Ballbesitz festgestellt, dann
+  * hat jeder Spieler die Möglichkeit, den neuen Ball einzuwerfen (um das Spiel fortsetzen zu können, falls der Spieler länger ausscheidet)
+  * Wird die Verbindung des Ballbesitzers wiederhergestellt, bevor ein neuer Ball eingeworfen wurde, wird der ursprüngliche Ballbesitz inklusive des verbindungslosen Zeitraums fortgesetzt (etwa zur Überbrückung der nächtlichen Zwangstrennung oder eines kurzen Stromausfalls)
+* Spiel und Wertung laufen kontinuierlich
+* Eine Runde ist nicht zeitlich begrenzt. Sie endet, wenn
+  * Ein neuer Spieler beitritt
+  * Ein Spieler die Runde verlässt
+  * Serverseitig eine entsprechende Funktion ausgelöst wird (z.B. Button "Runde jetzt beenden")
+
+#### Umsetzung Spielgerät
+
+* Der LED-Ring wird in gleichgroße Abschnitte unterteilt, sodass jeder teilnehmende Spieler durch einen Abschnitt repräsentiert wird.
+* Ballbesitz eines anderen Spielers wird durch (dezentes) Leuchten seines Abschnitts angezeigt.
+  * Optional: Ballbesitz eines anderen Spielers wird nur nach Tastendruck für einige Sekunden angezeigt
+  * Optional: Ballbesitz eines anderen Spielers kann durch Tastendruck ein- und ausgeschaltet werden.
+  * Optional: Ballbesitzanzeige kann mit Drehgeber gedimmt werden.
+* Eigener Ballbesitz wird durch Pulsieren des eigenen Abschnitts angezeigt.
+* Im Ballbesitz kann der Ball abgegeben werden:
+  * Durch Drehen am Drehgeber wird ein anderer Spieler gemäß Richtung und Drehwinkel ausgewählt. Dabei leuchtet der Abschnitt des jeweiligen Spielers auf.
+  * Durch Drücken der Taste wird der Ball an den ausgewählten Spieler abgespielt. Die Anzeige wechselt erst dann wieder in den Normalzustand, wenn die Transition bestätigt oder abgelehnt wurde.
+  * Ist die Abwesenheit eines Spielgeräts bekannt, blinkt dessen Abschnitt rot und die Abgabe an ihn wird nicht versucht.
+  * Ist kein anderer Spieler verfügbar, kann der Ball durch Tastendruck in die Luft geworfen werden. Er landet dann beim nächsten Spieler, dessen Verbindung wieder hergestellt wird.
+
 
 # Alte Projektzielbeschreibung
 
