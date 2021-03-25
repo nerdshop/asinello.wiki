@@ -1,0 +1,2 @@
+* Hardwarebeschaffung
+* Unterstützung Zusammenbau (Löten, ...)
