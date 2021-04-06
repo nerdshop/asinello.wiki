@@ -6,6 +6,6 @@
 * Drehencoder
     * z.B. KY-040﻿
 * LED-Ring
-    * z.B. WS2812B 16x Ring﻿
+    * z.B. [WS2812B 12x Ring﻿](https://de.aliexpress.com/item/32673494259.html)
 * Energieversorgung
 * ggf. Platinendesign
