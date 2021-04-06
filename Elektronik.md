@@ -7,6 +7,6 @@
 * Drehencoder
     * z.B. https://www.berrybase.de/bauelemente/passive-bauelemente/potentiometer/drehimpulsgeber/drehregler/rotary-encoder-mit-breakoutboard
 * LED-Ring
-    * z.B. [WS2812B 12x Ring﻿](https://de.aliexpress.com/item/32673494259.html)
+    * z.B. [WS2812B 12x Ring﻿](https://www.berrybase.de/sensoren-module/led/ws2812-13-neopixel/ringe/neopixel-ring-mit-12-ws2812-5050-rgb-leds)
 * Energieversorgung
 * ggf. Platinendesign
