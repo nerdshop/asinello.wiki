@@ -4,7 +4,7 @@
         * Baugleich auch https://www.az-delivery.de/products/d1-mini
         * Unterschied zu [D1 mini Pro](https://www.az-delivery.de/products/d1-mini-pro) und [D1 mini v3](https://www.az-delivery.de/products/d1-mini-v3) nicht klar
 * Drehencoder
-    * z.B. KY-040﻿
+    * z.B. https://www.amazon.de/WayinTop-Encoder-Drehgeber-Drehwinkelgeber-Druckknopf/dp/B07T3672VK/
 * LED-Ring
     * z.B. [WS2812B 12x Ring﻿](https://de.aliexpress.com/item/32673494259.html)
 * Energieversorgung
