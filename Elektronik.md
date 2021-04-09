@@ -9,4 +9,5 @@
 * LED-Ring
     * z.B. [WS2812B 12x Ring﻿](https://www.berrybase.de/sensoren-module/led/ws2812-13-neopixel/ringe/neopixel-ring-mit-12-ws2812-5050-rgb-leds)
 * Energieversorgung
+* Akustisches Signal
 * ggf. Platinendesign
