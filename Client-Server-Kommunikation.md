@@ -1,3 +1,13 @@
 # Protokoll
-
 Wir verwenden MQTT als Basisprotokoll.
+
+
+# Sequence Charts
+
+## Connection
+The connection of each client can be seen via the topic `/clients/<clientname>/alive`.
+Each client has to publish `true` to topic `/clients/<clientname>/alive`. To also inform clients connecting later, the message should be send retained.
+
+In addition, the client has to set the _Last Will and Testament_ (LWT) message `/clients/<clientname>/alive:false`, so the broker sends this message on disconnection.
+
+[Sequence Diagram](https://sequencediagram.org/index.html?presentationMode=readOnly#initialData=C4S2BsFMAIHkDtwnpA9LAZhpLoDkB7UDEAYwENQD4AoGgB3ICdRSRH5hoBZAgZwCOAVzDACDZq3blO0AMJJInAIISWZabIUglwAEJ1egkcDEAeALTbdygFyprK1OSQA3SLejAmQyDSPCogQWAHyO+vbhys5uHl4+fvBEMATuTPKKKrbh0MrQACYgfKTUKKTAfDR8jKR+hvyBpsFhmREOrdEuIO6eGC58MAAUADLkfMAA6iDg4ACUQA)
