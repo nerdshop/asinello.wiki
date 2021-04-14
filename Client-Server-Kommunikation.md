@@ -1,6 +1,10 @@
 # Protokoll
 Wir verwenden MQTT als Basisprotokoll.
 
+# Summary
+| Topics                        | Content       | Retained | Explanation                                  |
+| ----------------------------- | ------------- | -------- | ----------------------------------- |
+| /clients/_clientname_/alive   | true/false    | yes      | Availability of client, false is set bei LWT |
 
 # Sequence Charts
 
@@ -10,4 +14,4 @@ Each client has to publish `true` to topic `/clients/<clientname>/alive`. To als
 
 In addition, the client has to set the _Last Will and Testament_ (LWT) message `/clients/<clientname>/alive:false`, so the broker sends this message on disconnection.
 
-[Sequence Diagram](https://sequencediagram.org/index.html?presentationMode=readOnly#initialData=C4S2BsFMAIHkDtwnpA9LAZhpLoDkB7UDEAYwENQD4AoGgB3ICdRSRH5hoBZAgZwCOAVzDACDZq3blO0AMJJInAIISWZabIUglwAEJ1egkcDEAeALTbdygFyprK1OSQA3SLejAmQyDSPCogQWAHyO+vbhys5uHl4+fvBEMATuTPKKKrbh0MrQACYgfKTUKKTAfDR8jKR+hvyBpsFhmREOrdEuIO6eGC58MAAUADLkfMAA6iDg4ACUQA)
+[Sequence Diagram](https://sequencediagram.org/index.html?presentationMode=readOnly#initialData=C4S2BsFMAIHkDtwnpA9LAZhpLoDkB7UDEAYwENQD4AoGgB3ICdRSRH5hoBZAgZwCOAVzDACDZq3blO0AMJJInAIISWZabIUglwAEJ1egkcDEAeALTbdygFyprK1OSQA3SLejAmQyDSPCogQWAHyO+vbhys5uHl4+fvBEMATuTPKKKrbh0MrQACYgfKTUKKTAfDT5kHzeBACe5BjAkOlRNHyMpH6G-IGmwWGZEQ7D0S4g7p4YLnwwABQAMuS1AOog4OAAlEA)
