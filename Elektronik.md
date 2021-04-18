@@ -10,4 +10,7 @@
     * z.B. [WS2812B 12x Ring﻿](https://www.berrybase.de/sensoren-module/led/ws2812-13-neopixel/ringe/neopixel-ring-mit-12-ws2812-5050-rgb-leds)
 * Energieversorgung
 * Akustisches Signal
+    * z.B. https://www.berrybase.de/sensoren-module/audio-schall/pam8403-class-d-mini-verst-228-rkermodul-2x-3w-mit-lautst-228-rkeregler
+    * z.B.https://www.berrybase.de/sensoren-module/audio-schall/pam8403-class-d-mini-verst-228-rkermodul-2x-3w
+    * eventuell auch https://www.berrybase.de/sensoren-module/audio-schall/isd1820-universal-sound/voice-recording-modul
 * ggf. Platinendesign
