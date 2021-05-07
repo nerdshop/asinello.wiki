@@ -4,9 +4,12 @@ Wir verwenden MQTT als Basisprotokoll.
 # Summary
 | Topics                          | Content       | Retained | Explanation                                                    |
 | ------------------------------- | ------------- | -------- | -----------------------------------                            |
-| /clients/_clientname_/alive     | true/false    | yes      | Availability of client, false is set bei LWT                   |
-| /clients/_clientname_/bomb/drop | countdown     | no       | Hand over to next client. Countdown is the time until ignition |
-| /clients/_clientname_/bomb      | true/false    | yes      | State if the bomb is at client                                 |
+| /players/_playernumber_/aliv    | true/false    | yes      | Availability of player, false is set bei LWT                   |
+| /players/_playernumber_/name     | _string_    | yes      | Name of the player                  |
+| /players/_playernumber_/ball/drop | number     | no       | Referee gives ball player. Number might be a special secret |
+| /players/_playernumber_/ball/catched | number     | no       | Player received ballball player. Number might be a special secret |
+| /players/_playernumber_/ball/throw | number     | no       | Try to give ball to player number. Number is number of the player |
+| /players/_playernumber_/ball    | true/false    | yes      | State if the bomb is at player                                 |
 
 # Sequence Charts
 
